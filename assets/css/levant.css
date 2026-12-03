@@ -2,10 +2,10 @@
    Loaded after the other stylesheets; it only changes colours, fonts and small ornaments. */
 
 :root {
-  --white:  #fdfaf3;   /* plaster */
-  --off:    #f4ecdc;   /* limestone */
-  --subtle: #ebe0c9;   /* sandstone */
-  --border: #dccfb4;   /* mortar line */
+  --white:  #ffffff;   /* plaster */
+  --off:    #f8f7f3;   /* limestone */
+  --subtle: #f0eee8;   /* sandstone */
+  --border: #e2ded5;   /* mortar line */
   --ink:    #2b2620;   /* basalt */
   --mid:    #5c5345;
   --light:  #8d8270;
@@ -51,7 +51,7 @@ nav { background: var(--white); }
 .hero { background: var(--white) var(--lattice); background-size: 56px 56px; position: relative; }
 .hero::before {
   content: ''; position: absolute; inset: 0;
-  background: linear-gradient(90deg, var(--white) 0, var(--white) 46%, rgba(253,250,243,0.82) 100%);
+  background: linear-gradient(90deg, var(--white) 0, var(--white) 46%, rgba(255,255,255,0.82) 100%);
 }
 .hero > .container { position: relative; }
 .themes-bar { background: var(--off); }
@@ -71,10 +71,10 @@ nav { background: var(--white); }
 .cta-strip::before { content: ''; position: absolute; inset: 0; background: rgba(43,38,32,0.9); }
 .cta-strip > .container { position: relative; }
 .cta-text h2 { color: var(--white); }
-.cta-text p { color: rgba(253,250,243,0.6); }
+.cta-text p { color: rgba(255,255,255,0.6); }
 .btn-white { background: var(--off); color: var(--ink); }
 .btn-white:hover { background: #e3d3ae; }
-.btn-outline-white { color: var(--white); border-color: rgba(253,250,243,0.35); }
+.btn-outline-white { color: var(--white); border-color: rgba(255,255,255,0.35); }
 
 /* ----- THEME COLOURS ----- */
 .theme-quantum            { --tag-bg: #e3ebee; --tag-ink: #2f5673; --tag-line: #a9bfcb; }  /* Damascus tile blue */
@@ -83,7 +83,7 @@ nav { background: var(--white); }
 .theme-mobility           { --tag-bg: #e7ead3; --tag-ink: #56672f; --tag-line: #b7c193; }  /* olive */
 .theme-sustainability     { --tag-bg: #deeae3; --tag-ink: #2f6154; --tag-line: #a2c1b5; }  /* cedar */
 .theme-education          { --tag-bg: #f1dfe1; --tag-ink: #7b3345; --tag-line: #cfa3ab; }  /* pomegranate */
-.theme-all                { --tag-bg: #2b2620; --tag-ink: #fdfaf3; --tag-line: #2b2620; }
+.theme-all                { --tag-bg: #2b2620; --tag-ink: #ffffff; --tag-line: #2b2620; }
 
 /* ----- LABELS AND BADGES ----- */
 .talk-badge.upcoming { background: #f3dfd6; color: #9b3d2b; border-color: #d7a496; }
@@ -108,8 +108,8 @@ nav { background: var(--white); }
 .theme-visual svg [fill="#555555"] { fill: #2b2620; }
 .theme-visual svg [stroke="#b9b8b0"] { stroke: #c9b58a; }
 .theme-visual svg [fill="#b9b8b0"] { fill: #c9b58a; }
-.theme-visual svg [fill="#e4e3dc"] { fill: #f4ecdc; }
-.theme-visual svg [stroke="#e4e3dc"] { stroke: #ebe0c9; }
+.theme-visual svg [fill="#e4e3dc"] { fill: #f8f7f3; }
+.theme-visual svg [stroke="#e4e3dc"] { stroke: #f0eee8; }
 .theme-visual svg [stroke="#6a1b9a"], .theme-visual svg [stroke="#1a3a5c"] { stroke: #2f5673; }
 .theme-visual svg [fill="#6a1b9a"], .theme-visual svg [fill="#1a3a5c"] { fill: #2f5673; }
 .theme-visual svg [stroke="#7a8fa8"] { stroke: #b9ab8e; }
