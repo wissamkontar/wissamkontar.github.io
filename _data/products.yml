@@ -1,10 +1,13 @@
 # Research products: the public code repositories shown on the Research Products page, in the order shown.
 # repo: the repository's exact name on GitHub (the link is built from it).
+# name: the title shown on the card, if the repository's own name does not read well.
 # summary: one plain sentence on what it does.
 # Then ONE of: paper (the paper's title), project, or course.
 # theme: an id from themes.yml.   language: as GitHub shows it.
 # featured: true puts it on the home page (keep it to three).
 # hidden: true keeps a repository off the page entirely.
+# owner: the GitHub account that holds the repository, when it is a lab member's account and not the lab's own.
+#        These are added here by hand; they do not appear by themselves.
 # A new public repository on the GitHub account appears on the page by itself, with the description
 # written on GitHub; add it here to give it a proper summary, paper and theme.
 
@@ -35,11 +38,27 @@
   theme: quantum
   language: Python
 
+- repo: quantum-driver-representation
+  owner: mselayan
+  name: Quantum Driver Representation
+  summary: Describes each driver as a mix of a few behavioral profiles that shifts with the traffic around them.
+  paper: Quantum-Inspired Modeling of Driving Behavior
+  theme: quantum
+  language: Python
+
 - repo: Consensus-AV-Analysis
   summary: Examines how automated vehicles balance safety, interaction and performance, and where their behavior can reach consensus with the traffic around them.
   paper: "Consensus-aware AV behavior: Trade-offs between safety, interaction, and performance in mixed urban traffic"
   theme: super-intelligence
   language: Jupyter Notebook
+
+- repo: morl-sac-av-alignment
+  owner: mselayan
+  name: MORL SAC AV Alignment
+  summary: Trains an autonomous vehicle to balance risk, flow and smoothness the way real driving data shows, then tests it on road networks it has never seen.
+  paper: From Observed Trade-Offs to Learned Behavior in Autonomous Driving
+  theme: super-intelligence
+  language: Python
 
 - repo: Mobility-Behavior-Evolution-During-an-Emergency
   summary: Follows how people's movement patterns change over the course of a long emergency.
