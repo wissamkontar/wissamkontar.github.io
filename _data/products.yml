@@ -66,6 +66,13 @@
   theme: mobility
   language: Python
 
+- repo: UNL-Pharmaceutical-Deserts
+  owner: ggabrys-source
+  summary: Maps where rural Nebraska lacks pharmacy access, and compares delivering medicines by truck alone with truck and drone together.
+  paper: "Where Pharmaceutical Deserts Are and How to Serve Them: A Geospatial Index and Autonomous Routing Study in Rural Nebraska"
+  theme: mobility
+  language: Python
+
 - repo: UNL-CIVE-202-Civil-Engineering-Analysis-II
   summary: Notebooks and materials for CIVE 202, Civil Engineering Analysis II, at the University of Nebraska-Lincoln.
   course: CIVE 202 · Civil Engineering Analysis II
