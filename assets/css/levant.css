@@ -54,7 +54,7 @@ nav { background: var(--white); }
   background: linear-gradient(90deg, var(--white) 0, var(--white) 46%, rgba(255,255,255,0.82) 100%);
 }
 .hero > .container { position: relative; }
-.themes-bar { background: var(--off); }
+.themes-bar { background: var(--white); }
 .theme-visual, .theme-visual img { background: #ffffff; }
 .hero-logo-wrap img { mix-blend-mode: multiply; }
 
@@ -64,7 +64,10 @@ nav { background: var(--white); }
 .btn-ghost:hover { background: var(--ink); color: var(--white); }
 .profile-link, .topic-chip, .news-filter button { border-radius: 2px; }
 .profile-link:hover { background: var(--off); }
-.pub-row:hover, .talk-item:hover { background: var(--white); }
+.pub-row:hover, .talk-item:hover { background: var(--off); }
+/* Every section sits on the same white; a hairline separates the ones that used to be tinted. */
+#publications, #talks, #news { background: var(--white); }
+.section + #publications, .section + #talks { border-top: 1px solid var(--border); }
 
 /* CTA band: basalt with a star lattice */
 .cta-strip { background: var(--ink) var(--lattice); background-size: 56px 56px; position: relative; }
