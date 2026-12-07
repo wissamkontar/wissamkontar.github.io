@@ -66,6 +66,10 @@ permalink: /team/
 <div class="divider"></div>
 
 <!-- ───────── Hiring ───────── -->
+<style>
+  .apply-list { margin: 1.1rem 0 0 1.3rem; max-width: 640px; color: var(--mid); line-height: 1.7; }
+  .apply-list li { padding-left: 0.3rem; margin-bottom: 0.35rem; }
+</style>
 <section class="section" id="join">
   <div class="container">
     <div class="section-header">
@@ -73,9 +77,15 @@ permalink: /team/
       <div class="section-header-row">
         <h2 class="section-title">We Are Hiring for Fall 2027</h2>
       </div>
-      <p class="section-intro">We are recruiting PhD and Master's students to start in Fall 2027. To apply, email your application to <a href="mailto:{{ site.email }}">{{ site.email }}</a>.</p>
+      <p class="section-intro">We are recruiting PhD and Master's students to start in Fall 2027. To apply, email <a href="mailto:{{ site.email }}?subject=PhD%20Applicant%20Fall%202027">{{ site.email }}</a> with the subject line "PhD Applicant Fall 2027" and include:</p>
+      <ol class="apply-list">
+        <li>Your CV</li>
+        <li>A research statement on the grand challenges you want to solve, as they relate to our lab's research portfolio</li>
+        <li>Links to your coding repositories and research products</li>
+        <li>Your transcripts</li>
+      </ol>
     </div>
-    <a href="mailto:{{ site.email }}?subject=Application%20for%20Fall%202027" class="btn btn-primary">Email Your Application →</a>
+    <a href="mailto:{{ site.email }}?subject=PhD%20Applicant%20Fall%202027" class="btn btn-primary">Email Your Application →</a>
   </div>
 </section>
 
